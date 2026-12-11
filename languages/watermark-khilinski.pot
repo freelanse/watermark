@@ -1,0 +1,1236 @@
+# Translation template for Khilinski Watermark.
+# Copyright (C) 2026 Khilinski.
+# Distributed under GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Khilinski Watermark 2.0.3\n"
+"Report-Msgid-Bugs-To: https://khilinski.com\n"
+"POT-Creation-Date: 2026-12-11 14:01+0000\n"
+"PO-Revision-Date: 2026-12-11 14:01+0000\n"
+"Last-Translator: Khilinski\n"
+"Language-Team: Translation contributors\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: src/classes/Helpers/Image.php:23
+msgid "Thumbnail"
+msgstr ""
+
+#: src/classes/Helpers/Image.php:24
+msgid "Medium"
+msgstr ""
+
+#: src/classes/Helpers/Image.php:25
+msgid "Intermediate"
+msgstr ""
+
+#: src/classes/Helpers/Image.php:26
+msgid "Large"
+msgstr ""
+
+#: src/classes/Helpers/Image.php:27
+msgid "Full Size"
+msgstr ""
+
+#: src/classes/Dashboard/Permissions.php:22
+msgid "Permissions"
+msgstr ""
+
+#: src/classes/Dashboard/Permissions.php:86
+msgid "Permissions saved."
+msgstr ""
+
+#: src/classes/Dashboard/Watermarks.php:25 src/classes/Metaboxes/Attachment/Watermarks.php:33
+#: src/classes/Watermark/PostType.php:70
+msgid "Watermarks"
+msgstr ""
+
+#: src/classes/Dashboard/Watermarks.php:39
+msgid "Watermark has been deleted."
+msgstr ""
+
+#: src/classes/Dashboard/Settings.php:23 src/classes/Settings/Settings.php:240
+msgid "Settings"
+msgstr ""
+
+#: src/classes/Dashboard/Tools.php:23
+msgid "Tools"
+msgstr ""
+
+#: src/classes/Dashboard/Tools.php:37
+msgid "Settings saved."
+msgstr ""
+
+#: src/classes/Dashboard/Dashboard.php:65 src/classes/Dashboard/Dashboard.php:66 src/views/dashboard/wrap.php:12
+#: src/views/notices/auto-watermark-warning.php:13
+msgid "Khilinski Watermark"
+msgstr ""
+
+#: src/classes/Core/Assets.php:177 src/classes/Metaboxes/Watermark/WatermarkContent.php:25
+#: src/classes/Watermark/Hooks.php:304
+msgid "Watermark"
+msgstr ""
+
+#: src/classes/Core/Assets.php:178 src/classes/Watermark/Hooks.php:305
+msgid "Restore original images"
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:51 src/classes/Watermark/Ajax.php:87 src/classes/Watermark/Ajax.php:121
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:61 src/classes/Watermark/Ajax.php:94
+msgid "You don't have permission to apply watermarks."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:68
+msgid "Watermark has been applied."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:102
+msgid "All watermarks has been applied."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:128
+msgid "You don't have permission to restore backup."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:137
+msgid "Original image has been restored."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:156
+msgid "No watermark data to save."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:167
+msgid "Something went wrong while saving temporary data."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:188
+msgid "Invalid request."
+msgstr ""
+
+#: src/classes/Core/Assets.php:135 src/classes/Core/Assets.php:252 src/classes/Watermark/Ajax.php:219
+msgid "Something went wrong. Please refresh the page and try again."
+msgstr ""
+
+#: src/classes/Watermark/Ajax.php:262
+#, python-format
+msgid "%s error has occured."
+msgid_plural "%s errors has occured."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Watermark/Handler.php:129
+msgid "Text"
+msgstr ""
+
+#: src/classes/Watermark/Handler.php:133
+msgid "Image"
+msgstr ""
+
+#: src/classes/Watermark/Handler.php:241
+msgid "You try to watermark an item that doesn't exist. Please refresh the page and try again."
+msgstr ""
+
+#: src/classes/Watermark/Handler.php:312
+msgid "Watermark \"%1$s\" couldn't be applied for \"%2$s\" image size: %3$s"
+msgstr ""
+
+#: src/classes/Watermark/Handler.php:455
+msgctxt "Placeholder for watermark text preview if no text specified."
+msgid "no_text"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:52
+msgctxt "post type general name"
+msgid "Watermarks"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:53
+msgctxt "post type singular name"
+msgid "Watermark"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:54
+msgctxt "admin menu"
+msgid "Watermarks"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:55
+msgctxt "add new on admin bar"
+msgid "Watermark"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:56
+msgctxt "Watermark"
+msgid "Add New"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:57 src/views/dashboard/pages/watermarks.php:51
+msgid "Add New Watermark"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:58
+msgid "New Watermark"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:59
+msgid "Edit Watermark"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:60
+msgid "View Watermark"
+msgstr ""
+
+#: src/classes/Core/Assets.php:181 src/classes/Watermark/PostType.php:61 src/views/dashboard/pages/tools.php:21
+msgid "All Watermarks"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:62
+msgid "Search Watermarks"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:63
+msgid "Parent Watermarks:"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:64
+msgid "No watermarks found."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:65
+msgid "No watermarks found in Trash."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:143 src/classes/Watermark/PostType.php:146
+msgid "Watermark updated."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:144
+msgid "Custom field updated."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:145
+msgid "Custom field deleted."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:147
+#, python-format
+msgid "Watermark restored to revision from %s"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:148 src/classes/Watermark/PostType.php:149
+msgid "Watermark saved."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:150
+msgid "Watermark submitted."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:152
+msgid "Watermark scheduled for: <strong>%1$s</strong>."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:153
+msgid "M j, Y @ G:i"
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:155
+msgid "Watermark draft updated."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:175
+#, python-format
+msgid "%s watermark updated."
+msgid_plural "%s watermarks updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Watermark/PostType.php:176
+msgid "1 watermarkt not updated, somebody is editing it."
+msgstr ""
+
+#: src/classes/Watermark/PostType.php:178
+#, python-format
+msgid "%s watermark not updated, somebody is editing it."
+msgid_plural "%s watermarks not updated, somebody is editing them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Watermark/PostType.php:180
+#, python-format
+msgid "%s watermark permanently deleted."
+msgid_plural "%s watermarks permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Watermark/PostType.php:182
+#, python-format
+msgid "%s watermark moved to the Trash."
+msgid_plural "%s watermarks moved to the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Watermark/PostType.php:184
+#, python-format
+msgid "%s watermark restored from the Trash."
+msgid_plural "%s watermarks restored from the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/Placeholders/Resolver.php:69
+msgid "Placeholder must be an instance of abstract Placeholder class."
+msgstr ""
+
+#: src/classes/Features/AttachmentOptOut.php:52
+msgid "Do not apply automatic watermarks to this image"
+msgstr ""
+
+#: src/classes/Features/AttachmentOptOut.php:56
+msgid "Automatic watermark"
+msgstr ""
+
+#: src/classes/Features/AttachmentOptOut.php:59
+msgid "This setting is also inherited by cropped or edited copies of this image."
+msgstr ""
+
+#: src/classes/Features/CacheBusting.php:47
+msgctxt "\"Cache busting\" setting description line 1"
+msgid "This feature will add version parameter to image file url. This will prevent browser from using cached image."
+msgstr ""
+
+#: src/classes/Features/CacheBusting.php:52
+msgctxt "\"Cache busting\" setting description line 2"
+msgid ""
+"Without this option turned on browser might display original image which was cached before instead of the watermarked"
+" one."
+msgstr ""
+
+#: src/classes/Features/CacheBusting.php:57
+msgctxt "\"Cache busting\" setting description line 3"
+msgid "Turn this off only if it causes problems in your environment (e.g. images do not show at all)."
+msgstr ""
+
+#: src/classes/Features/CacheBusting.php:65
+msgid "Cache busting"
+msgstr ""
+
+#: src/classes/Features/SrcsetFilter.php:50
+msgid "Filter srcset"
+msgstr ""
+
+#: src/classes/Features/SrcsetFilter.php:51
+msgctxt "Continuation of \"Filter srcset\" setting label."
+msgid "for watermarked images"
+msgstr ""
+
+#: src/classes/Features/SrcsetFilter.php:55
+msgctxt "\"Filter srcset\" setting description line 1"
+msgid ""
+"Srcset attribute contains information about other image sizes and lets the browser decide which image to display "
+"based on the screen size."
+msgstr ""
+
+#: src/classes/Features/SrcsetFilter.php:60
+msgctxt "\"Filter srcset\" setting description line 2"
+msgid "This is good in general but it might cause problems if some watermarks are applied only to certain image sizes."
+msgstr ""
+
+#: src/classes/Features/SrcsetFilter.php:65
+msgctxt "\"Filter srcset\" setting description line 3"
+msgid "With this option enabled srcset attribute will only contain image sizes watermarked the same way."
+msgstr ""
+
+#: src/classes/Core/Manager.php:67
+#, python-format
+msgid "Class \"%s\" does not exist."
+msgstr ""
+
+#: src/classes/Core/Manager.php:69
+msgid "Class \"%1$s\" must extend %2$s."
+msgstr ""
+
+#: src/classes/Core/Manager.php:71
+msgid "Class \"%1$s\" must implement %2$s interface."
+msgstr ""
+
+#: src/classes/Core/Manager.php:73
+#, python-format
+msgid "Object of type \"%s\" cannot be created."
+msgstr ""
+
+#: src/classes/Core/Assets.php:144
+#, python-format
+msgid "You are about to permanently delete \"%s\". Are you sure?"
+msgstr ""
+
+#: src/classes/Core/Assets.php:145
+msgid "There are no images eligible for watermarking."
+msgstr ""
+
+#: src/classes/Core/Assets.php:146
+msgid "There are no backed up images."
+msgstr ""
+
+#: src/classes/Core/Assets.php:148 src/classes/Core/Assets.php:188
+#, python-format
+msgid "Watermarked %s images"
+msgstr ""
+
+#: src/classes/Core/Assets.php:150 src/classes/Core/Assets.php:190
+#, python-format
+msgid "Restored %s images"
+msgstr ""
+
+#: src/classes/Core/Assets.php:152 src/classes/Core/Assets.php:192
+#, python-format
+msgid "Successfully watermarked %s images."
+msgstr ""
+
+#: src/classes/Core/Assets.php:154 src/classes/Core/Assets.php:194
+#, python-format
+msgid "Successfully restored %s images."
+msgstr ""
+
+#: src/classes/Core/Assets.php:156 src/classes/Core/Assets.php:196
+msgid "An error occured while processing %1$s: %2$s"
+msgstr ""
+
+#: src/classes/Core/Assets.php:175
+msgid "No items selected"
+msgstr ""
+
+#: src/classes/Core/Assets.php:176
+msgid "Watermark Selected"
+msgstr ""
+
+#: src/classes/Core/Assets.php:179 src/classes/Core/Assets.php:251
+msgid "Cancel"
+msgstr ""
+
+#: src/classes/Core/Assets.php:180 src/views/dashboard/pages/tools.php:19
+msgid "Select Watermark"
+msgstr ""
+
+#: src/classes/Core/Assets.php:182
+msgctxt "label for unsupported attachment type (other than image)"
+msgid "Not supported"
+msgstr ""
+
+#: src/classes/Core/Assets.php:183
+msgctxt "label for image used as watermark"
+msgid "Used as watermark"
+msgstr ""
+
+#: src/classes/Core/Assets.php:184
+msgctxt "label for attachments which has no backup to restore"
+msgid "No backup available"
+msgstr ""
+
+#: src/classes/Core/Assets.php:185
+msgid "None from the selected items qualified for watermarking."
+msgstr ""
+
+#: src/classes/Core/Assets.php:186
+msgid "No backup available for any of selected items."
+msgstr ""
+
+#: src/classes/Core/Assets.php:249
+msgid "Yes"
+msgstr ""
+
+#: src/classes/Core/Assets.php:250
+msgid "OK"
+msgstr ""
+
+#: src/classes/Core/View.php:95
+#, python-format
+msgid "View name should be a string, %s given."
+msgstr ""
+
+#: src/classes/Core/View.php:95
+msgid "Invalid view name type"
+msgstr ""
+
+#: src/classes/Core/View.php:102
+#, python-format
+msgid "View file does not exist: %s"
+msgstr ""
+
+#: src/classes/Core/View.php:102
+msgid "View not found"
+msgstr ""
+
+#: src/classes/Core/Installer.php:369
+msgid "Image Watermark"
+msgstr ""
+
+#: src/classes/Core/Installer.php:420
+msgid "Text Watermark"
+msgstr ""
+
+#: src/classes/AttachmentProcessor/Manager.php:33
+msgid "GD"
+msgstr ""
+
+#: src/classes/AttachmentProcessor/Manager.php:42
+#, python-format
+msgid "Attachment processor class \"%s\" does not exist."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/Manager.php:44
+msgid "Attachment processor \"%1$s\" must extend %2$s."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/Manager.php:46
+#, python-format
+msgid "Attachment processor of type \"%s\" cannot be created."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessor.php:73
+msgid "Params should be an array."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessor.php:120
+msgid "Watermark should be an instance of Khilinski\\Watermark\\Watermark\\Watermark class."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:195
+msgid "Watermark should be instance of Khilinski Watermark."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:199
+msgid "Text preview can be only generated for text watermark."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:203
+msgid "Watermark text not specified."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:210
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:514
+#, python-format
+msgid "Font \"%s\" could not be found. "
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:218
+msgid "Could not create output image."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:383
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:507
+msgid "Could not create output image. Please check your server configuration."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:389
+msgid "Watermark image file does not exist."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:395
+msgid "Something went wrong while processing watermark image."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:434
+msgid "Could not create temporary image. Please check your server configuration."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:492
+msgid "Something went wrong while applying watermark image."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:530
+msgid "Something went wrong while allocating text color."
+msgstr ""
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:547
+msgid "Something went wrong while applying watermark text."
+msgstr ""
+
+#: src/classes/Settings/Section.php:106
+#, python-format
+msgid "Settings must be an instance of Khilinski\\Watermark\\Settings\\Settings. %s given"
+msgstr ""
+
+#: src/classes/Settings/Section.php:122
+#, python-format
+msgid "Field must be an instance of Khilinski\\Watermark\\Settings\\Field. %s given"
+msgstr ""
+
+#: src/classes/Settings/Settings.php:59
+msgid "General"
+msgstr ""
+
+#: src/classes/Settings/Settings.php:100
+msgid "Jpeg Quality"
+msgstr ""
+
+#: src/classes/Settings/Settings.php:102
+msgid "Set jpeg quality from 0 (worst quality, smaller file) to 100 (best quality, biggest file). Set -1 for default quality."
+msgstr ""
+
+#: src/classes/Settings/Settings.php:110
+msgid "WebP Quality"
+msgstr ""
+
+#: src/classes/Settings/Settings.php:112
+msgid "WebP output quality from 0 (smallest file) to 100 (best quality)."
+msgstr ""
+
+#: src/classes/Settings/Settings.php:120
+msgid "AVIF Quality"
+msgstr ""
+
+#: src/classes/Settings/Settings.php:122
+msgid "AVIF output quality from 0 (smallest file) to 100 (best quality)."
+msgstr ""
+
+#: src/classes/Settings/Field.php:188 src/classes/Settings/Settings.php:154
+#, python-format
+msgid "Section must be an instance of Khilinski\\Watermark\\Settings\\Section. %s given"
+msgstr ""
+
+#: src/classes/Backup/LocalBackupper.php:59
+msgid "Could not copy attachment file to backup directory."
+msgstr ""
+
+#: src/classes/Backup/LocalBackupper.php:82
+msgid "Could not restore attachment."
+msgstr ""
+
+#: src/classes/Backup/LocalBackupper.php:105
+msgid "Could not remove backup file."
+msgstr ""
+
+#: src/classes/Backup/LocalBackupper.php:152
+msgid "Could not create backup directory."
+msgstr ""
+
+#: src/classes/Backup/Manager.php:41
+msgid "Local Backup"
+msgstr ""
+
+#: src/classes/Backup/Manager.php:50
+#, python-format
+msgid "Backupper class \"%s\" does not exist."
+msgstr ""
+
+#: src/classes/Backup/Manager.php:52
+msgid "Backupper \"%1$s\" must implement %2$s interface."
+msgstr ""
+
+#: src/classes/Backup/Manager.php:54
+#, python-format
+msgid "Backupper of type \"%s\" cannot be created."
+msgstr ""
+
+#: src/classes/Backup/Manager.php:69
+msgid "Backup"
+msgstr ""
+
+#: src/classes/Backup/Manager.php:83
+msgid "Enable backup"
+msgstr ""
+
+#: src/classes/Backup/Manager.php:100
+msgid "Backupper"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentUploadDate.php:25
+msgid "Attachment upload date"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentMimeType.php:25
+msgid "Attachment MIME type"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentID.php:25
+msgid "Attachment ID"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentPage.php:25
+msgid "Attachment page URL"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentPage.php:26
+msgid "http://example.com/forest-landscape"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentSize.php:25
+msgid "Attachment size"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentSize.php:26
+msgid "2 MB"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentDirectUrl.php:25
+msgid "Attachment direct URL"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentDirectUrl.php:26
+msgid "http://example.com/wp-content/uploads/2018/02/forest-landscape.jpg"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentTitle.php:25
+msgid "Attachment title"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentTitle.php:26
+msgid "Forest landscape"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentWidth.php:25
+msgid "Attachment width"
+msgstr ""
+
+#: src/classes/Placeholders/Attachment/AttachmentHeight.php:25
+msgid "Attachment height"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorDisplayName.php:25
+msgid "Author display name"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorDisplayName.php:26 src/classes/Placeholders/User/UserDisplayName.php:26
+msgid "John - fast finegrs - Doe"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorUrl.php:25
+msgid "Author website URL"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorUrl.php:26 src/classes/Placeholders/User/UserUrl.php:26
+msgid "johndoe.com"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorLogin.php:25
+msgid "Author login"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorLogin.php:26 src/classes/Placeholders/User/UserLogin.php:26
+msgid "johndoe"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorEmail.php:25
+msgid "Author email"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorEmail.php:26 src/classes/Placeholders/User/UserEmail.php:26
+msgid "john.doe@example.com"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorNicename.php:25
+msgid "Author nicename"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorNicename.php:26 src/classes/Placeholders/User/UserNicename.php:26
+msgid "Johhnie"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorRole.php:25
+msgid "Author role"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorRole.php:26 src/classes/Placeholders/User/UserRole.php:26
+msgid "Subscriber"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorLastName.php:25
+msgid "Author last name"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorLastName.php:26 src/classes/Placeholders/User/UserLastName.php:26
+msgid "Doe"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorID.php:25
+msgid "Author ID"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorFirstName.php:25
+msgid "Author first name"
+msgstr ""
+
+#: src/classes/Placeholders/Author/AuthorFirstName.php:26 src/classes/Placeholders/User/UserFirstName.php:26
+msgid "John"
+msgstr ""
+
+#: src/classes/Placeholders/DateTime/Date.php:25
+msgid "Current date"
+msgstr ""
+
+#: src/classes/Placeholders/DateTime/Time.php:25
+msgid "Current time"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/BlogUrl.php:25
+msgid "Blog URL"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/BlogUrl.php:26
+msgid "http://example.com"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/AdminEmail.php:25
+msgid "Admin email"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/AdminEmail.php:26
+msgid "admin@example.com"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/BlogName.php:25
+msgid "Blog name"
+msgstr ""
+
+#: src/classes/Placeholders/Blog/BlogName.php:26
+msgid "John Doe's Blog"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserNicename.php:25
+msgid "User nicename"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserUrl.php:25
+msgid "User website URL"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserFirstName.php:25
+msgid "User first name"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserRole.php:25
+msgid "User role"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserDisplayName.php:25
+msgid "User display name"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserID.php:25
+msgid "User ID"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserLogin.php:25
+msgid "User login"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserEmail.php:25
+msgid "User email"
+msgstr ""
+
+#: src/classes/Placeholders/User/UserLastName.php:25
+msgid "User last name"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Placeholders.php:32
+msgid "Placeholders"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Scaling.php:24
+msgid "Scaling"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/ApplyingRules.php:28
+msgid "Applying Rules"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:38
+msgid "Preview"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:65
+msgid "Select preview image"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:66
+msgid "Change preview image"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:97
+msgid "No attachment id."
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:103
+msgid "No watermark id."
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Preview.php:119
+msgid "Saving preview image failed."
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Alignment.php:24 src/views/edit-screen/metaboxes/watermark/alignment.php:13
+msgid "Alignment"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/Submitdiv.php:24 src/views/edit-screen/metaboxes/watermark/submitdiv.php:23
+msgid "Save"
+msgstr ""
+
+#: src/classes/Metaboxes/Watermark/TextOptions.php:27
+msgid "Text Options"
+msgstr ""
+
+#: src/views/notices/untrash-error.php:10
+msgid "You can only have 2 active watermarks. Please delete some other watermark to restore this one."
+msgstr ""
+
+#: src/views/notices/auto-watermark-warning.php:14
+msgid "All images uploaded on this page will be watermarked by Auto Watermark feature."
+msgstr ""
+
+#: src/views/notices/auto-watermark-warning.php:16
+msgctxt "link text for media library in grid mode"
+msgid "Grid Mode"
+msgstr ""
+
+#: src/views/notices/auto-watermark-warning.php:20
+#, python-format
+msgid "Use %s instead, so you can enable/disable Auto Watermark feature."
+msgstr ""
+
+#: src/views/notices/watermarks-number-exceeded-error.php:10
+msgid "You can only configure 2 watermarks. Please edit already existing ones."
+msgstr ""
+
+#: src/views/edit-screen/watermark-type-selector.php:11
+msgid "Watermark Type"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:29
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:34 src/views/upload/switch.php:13
+msgid "Auto Watermark"
+msgstr ""
+
+#: src/views/dashboard/pages/permissions.php:50 src/views/dashboard/pages/settings.php:19
+msgid "Save Changes"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:12
+msgid "Bulk Watermark"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:14
+msgid "Using this tool you can quickly apply watermark to all images in the Media Library."
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:28
+msgid "Start"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:29
+msgid ""
+"Note: The same watermark will never get applied twice to the same image. This tool is safe to use even if some of the"
+" images are already watermarked."
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:31
+msgid "There are no image attachments in your Media Library available for watermarking."
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:34
+msgctxt "link text for new watermark page"
+msgid "create watermark"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:36
+#, python-format
+msgid "There are no watermarks configured. Please %s first."
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:44
+msgid "Restore Backup"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:46
+msgid "Here you can quickly restore backup for all images in Media Library."
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:51
+#, python-format
+msgid "There is %s backed up image in your Media Library."
+msgid_plural "There are %s backed up images in your Media Library."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/dashboard/pages/tools.php:61
+msgid "Restore"
+msgstr ""
+
+#: src/views/dashboard/pages/tools.php:62
+msgid "There are no backed up images in your Media Library."
+msgstr ""
+
+#: src/views/dashboard/pages/permissions.php:11
+msgid ""
+"Select, which user roles can have a permission to apply watermarks (only roles with permission to upload files are "
+"listed here)"
+msgstr ""
+
+#: src/views/dashboard/pages/permissions.php:27
+msgid "Allow to create watermarks"
+msgstr ""
+
+#: src/views/dashboard/pages/permissions.php:33
+msgid "Allow to edit others watermarks"
+msgstr ""
+
+#: src/views/dashboard/pages/permissions.php:39
+msgid "Allow to apply watermarks"
+msgstr ""
+
+#: src/views/dashboard/pages/watermarks.php:19 src/views/dashboard/pages/watermarks.php:37
+#, python-format
+msgid "Edit “%s”"
+msgstr ""
+
+#: src/views/dashboard/pages/watermarks.php:37
+msgid "Edit"
+msgstr ""
+
+#: src/views/dashboard/pages/watermarks.php:41
+#, python-format
+msgid "Permanently Delete “%s”"
+msgstr ""
+
+#: src/views/dashboard/pages/watermarks.php:41 src/views/edit-screen/metaboxes/watermark/submitdiv.php:18
+msgid "Delete Permanently"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:14
+msgid "Choose preview image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:14
+msgid "Set as preview image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:18
+msgid "Click on image to show fullsize preview."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:46
+msgid "Offset"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:50
+msgid "x"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:57 src/views/edit-screen/metaboxes/watermark/alignment.php:71
+msgid "px"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:58 src/views/edit-screen/metaboxes/watermark/alignment.php:72
+msgid "%"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:64
+msgid "y"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Choose Watermark Image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Set as Watermark Image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Select/Upload Image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:22
+msgid "Note: Opacity can be applied to gif and jpg images only."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:26
+msgid "Click on image to change it."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:50
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:31
+msgid "Opacity"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:39
+msgid "Opacity does not apply to png images."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:48
+msgid "Watermark text"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:49
+msgid "You can use placeholders listed in \"Placeholders\" metabox."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:13
+msgid "Font"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:23
+msgid "Text color"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:28
+msgid "Text size"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:39
+msgid "Text angle"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:13
+msgid "Scaling mode"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:16
+msgid "None"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:17
+msgid "Cover"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:18
+msgid "Contain"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:19
+msgid "Fit to width"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:20
+msgid "Fit to height"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:25
+msgid "Scale down only"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:28
+msgid "Check this option to scale watermark only if watermark image is larger than the image being watermarked."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:30
+msgid ""
+"Note: if this option is not checked watermark image will also get scaled up on bigger images which might result in "
+"loss of quality/redability."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:34
+msgid "Scale"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:13
+msgid "Image sizes"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:24
+msgid "Select which image sizes should be watermarked"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:30
+msgid ""
+"Auto Watermark option allows to apply watermark automatically during image upload. Below you can configure this "
+"behavior."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:37
+msgid "Automatically apply this watermark during image upload"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:42
+msgid "Image types"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:53
+msgid "Select which image types should be automatically watermarked"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:57
+msgid "Post types"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:62
+msgid "Unattached Images"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:63
+msgid "uploaded through the media library page"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:76
+msgid "Select what post type attachments should be automatically watermarked"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:80
+msgid "Allow for all users"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:83
+msgid "Check this to enable Auto Watermark for all users"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:85
+msgid "If unchecked, Auto Watermark function will depend on the role settings."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/preview-popup.php:11
+msgid "Close media panel"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/preview-popup.php:14
+msgid "Watermark preview"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/placeholders.php:10
+msgid "Search placeholders"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/watermark/placeholders.php:18
+msgid "Example:"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:18
+msgid "Applied"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:20
+msgid "Apply"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:32
+msgid "Apply all watermarks"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:34
+msgid "Apply remaining watermarks"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:42
+msgid "Restore original image"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:47
+msgid "There are no watermarks configured."
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:48
+msgid "Create watermark"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:52
+msgid "This image contains watermarks which has been removed:"
+msgstr ""
+
+#: src/views/edit-screen/metaboxes/attachment/used-as-watermark.php:10
+msgid "This image is used as watermark image in the following watermarks:"
+msgstr ""
+

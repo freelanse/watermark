@@ -1,0 +1,1263 @@
+# Russian (Russia) translations for Khilinski Watermark.
+# Copyright (C) 2026 Khilinski.
+# Distributed under GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Khilinski Watermark 2.0.3\n"
+"Report-Msgid-Bugs-To: https://khilinski.com\n"
+"POT-Creation-Date: 2026-12-11 14:01+0000\n"
+"PO-Revision-Date: 2026-12-11 14:01+0000\n"
+"Last-Translator: Khilinski\n"
+"Language: ru_RU\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: src/classes/Helpers/Image.php:23
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+#: src/classes/Helpers/Image.php:24
+msgid "Medium"
+msgstr "Средний размер"
+
+#: src/classes/Helpers/Image.php:25
+msgid "Intermediate"
+msgstr "Средний увеличенный размер"
+
+#: src/classes/Helpers/Image.php:26
+msgid "Large"
+msgstr "Большой размер"
+
+#: src/classes/Helpers/Image.php:27
+msgid "Full Size"
+msgstr "Полный размер"
+
+#: src/classes/Dashboard/Permissions.php:22
+msgid "Permissions"
+msgstr "Права доступа"
+
+#: src/classes/Dashboard/Permissions.php:86
+msgid "Permissions saved."
+msgstr "Настройки прав сохранены."
+
+#: src/classes/Dashboard/Watermarks.php:25 src/classes/Metaboxes/Attachment/Watermarks.php:33
+#: src/classes/Watermark/PostType.php:70
+msgid "Watermarks"
+msgstr "Водяные знаки"
+
+#: src/classes/Dashboard/Watermarks.php:39
+msgid "Watermark has been deleted."
+msgstr "Водяной знак удалён."
+
+#: src/classes/Dashboard/Settings.php:23 src/classes/Settings/Settings.php:240
+msgid "Settings"
+msgstr "Настройки"
+
+#: src/classes/Dashboard/Tools.php:23
+msgid "Tools"
+msgstr "Инструменты"
+
+#: src/classes/Dashboard/Tools.php:37
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+#: src/classes/Dashboard/Dashboard.php:65 src/classes/Dashboard/Dashboard.php:66 src/views/dashboard/wrap.php:12
+#: src/views/notices/auto-watermark-warning.php:13
+msgid "Khilinski Watermark"
+msgstr "Khilinski Watermark"
+
+#: src/classes/Core/Assets.php:177 src/classes/Metaboxes/Watermark/WatermarkContent.php:25
+#: src/classes/Watermark/Hooks.php:304
+msgid "Watermark"
+msgstr "Водяной знак"
+
+#: src/classes/Core/Assets.php:178 src/classes/Watermark/Hooks.php:305
+msgid "Restore original images"
+msgstr "Восстановить исходные изображения"
+
+#: src/classes/Watermark/Ajax.php:51 src/classes/Watermark/Ajax.php:87 src/classes/Watermark/Ajax.php:121
+msgid "Something went wrong. Please try again."
+msgstr "Произошла ошибка. Попробуйте ещё раз."
+
+#: src/classes/Watermark/Ajax.php:61 src/classes/Watermark/Ajax.php:94
+msgid "You don't have permission to apply watermarks."
+msgstr "Недостаточно прав для нанесения водяных знаков."
+
+#: src/classes/Watermark/Ajax.php:68
+msgid "Watermark has been applied."
+msgstr "Водяной знак нанесён."
+
+#: src/classes/Watermark/Ajax.php:102
+msgid "All watermarks has been applied."
+msgstr "Все водяные знаки нанесены."
+
+#: src/classes/Watermark/Ajax.php:128
+msgid "You don't have permission to restore backup."
+msgstr "Недостаточно прав для восстановления резервных копий."
+
+#: src/classes/Watermark/Ajax.php:137
+msgid "Original image has been restored."
+msgstr "Исходное изображение восстановлено."
+
+#: src/classes/Watermark/Ajax.php:156
+msgid "No watermark data to save."
+msgstr "Нет данных водяного знака для сохранения."
+
+#: src/classes/Watermark/Ajax.php:167
+msgid "Something went wrong while saving temporary data."
+msgstr "Произошла ошибка при сохранении временных данных."
+
+#: src/classes/Watermark/Ajax.php:188
+msgid "Invalid request."
+msgstr "Некорректный запрос."
+
+#: src/classes/Core/Assets.php:135 src/classes/Core/Assets.php:252 src/classes/Watermark/Ajax.php:219
+msgid "Something went wrong. Please refresh the page and try again."
+msgstr "Произошла ошибка. Обновите страницу и попробуйте снова."
+
+#: src/classes/Watermark/Ajax.php:262
+#, python-format
+msgid "%s error has occured."
+msgid_plural "%s errors has occured."
+msgstr[0] "Произошло ошибок: %s."
+msgstr[1] "Произошло ошибок: %s."
+msgstr[2] "Произошло ошибок: %s."
+
+#: src/classes/Watermark/Handler.php:129
+msgid "Text"
+msgstr "Текст"
+
+#: src/classes/Watermark/Handler.php:133
+msgid "Image"
+msgstr "Изображение"
+
+#: src/classes/Watermark/Handler.php:241
+msgid "You try to watermark an item that doesn't exist. Please refresh the page and try again."
+msgstr "Вы пытаетесь нанести водяной знак на несуществующий объект. Обновите страницу и попробуйте снова."
+
+#: src/classes/Watermark/Handler.php:312
+msgid "Watermark \"%1$s\" couldn't be applied for \"%2$s\" image size: %3$s"
+msgstr "Не удалось нанести водяной знак «%1$s» на размер изображения «%2$s»: %3$s"
+
+#: src/classes/Watermark/Handler.php:455
+msgctxt "Placeholder for watermark text preview if no text specified."
+msgid "no_text"
+msgstr "нет_текста"
+
+#: src/classes/Watermark/PostType.php:52
+msgctxt "post type general name"
+msgid "Watermarks"
+msgstr "Водяные знаки"
+
+#: src/classes/Watermark/PostType.php:53
+msgctxt "post type singular name"
+msgid "Watermark"
+msgstr "Водяной знак"
+
+#: src/classes/Watermark/PostType.php:54
+msgctxt "admin menu"
+msgid "Watermarks"
+msgstr "Водяные знаки"
+
+#: src/classes/Watermark/PostType.php:55
+msgctxt "add new on admin bar"
+msgid "Watermark"
+msgstr "Водяной знак"
+
+#: src/classes/Watermark/PostType.php:56
+msgctxt "Watermark"
+msgid "Add New"
+msgstr "Добавить новый"
+
+#: src/classes/Watermark/PostType.php:57 src/views/dashboard/pages/watermarks.php:51
+msgid "Add New Watermark"
+msgstr "Добавить водяной знак"
+
+#: src/classes/Watermark/PostType.php:58
+msgid "New Watermark"
+msgstr "Новый водяной знак"
+
+#: src/classes/Watermark/PostType.php:59
+msgid "Edit Watermark"
+msgstr "Редактировать водяной знак"
+
+#: src/classes/Watermark/PostType.php:60
+msgid "View Watermark"
+msgstr "Просмотреть водяной знак"
+
+#: src/classes/Core/Assets.php:181 src/classes/Watermark/PostType.php:61 src/views/dashboard/pages/tools.php:21
+msgid "All Watermarks"
+msgstr "Все водяные знаки"
+
+#: src/classes/Watermark/PostType.php:62
+msgid "Search Watermarks"
+msgstr "Найти водяные знаки"
+
+#: src/classes/Watermark/PostType.php:63
+msgid "Parent Watermarks:"
+msgstr "Родительские водяные знаки:"
+
+#: src/classes/Watermark/PostType.php:64
+msgid "No watermarks found."
+msgstr "Водяные знаки не найдены."
+
+#: src/classes/Watermark/PostType.php:65
+msgid "No watermarks found in Trash."
+msgstr "В корзине водяные знаки не найдены."
+
+#: src/classes/Watermark/PostType.php:143 src/classes/Watermark/PostType.php:146
+msgid "Watermark updated."
+msgstr "Водяной знак обновлён."
+
+#: src/classes/Watermark/PostType.php:144
+msgid "Custom field updated."
+msgstr "Произвольное поле обновлено."
+
+#: src/classes/Watermark/PostType.php:145
+msgid "Custom field deleted."
+msgstr "Произвольное поле удалено."
+
+#: src/classes/Watermark/PostType.php:147
+#, python-format
+msgid "Watermark restored to revision from %s"
+msgstr "Водяной знак восстановлен из редакции от %s"
+
+#: src/classes/Watermark/PostType.php:148 src/classes/Watermark/PostType.php:149
+msgid "Watermark saved."
+msgstr "Водяной знак сохранён."
+
+#: src/classes/Watermark/PostType.php:150
+msgid "Watermark submitted."
+msgstr "Водяной знак отправлен."
+
+#: src/classes/Watermark/PostType.php:152
+msgid "Watermark scheduled for: <strong>%1$s</strong>."
+msgstr "Публикация водяного знака запланирована на: <strong>%1$s</strong>."
+
+#: src/classes/Watermark/PostType.php:153
+msgid "M j, Y @ G:i"
+msgstr "j F Y г. в H:i"
+
+#: src/classes/Watermark/PostType.php:155
+msgid "Watermark draft updated."
+msgstr "Черновик водяного знака обновлён."
+
+#: src/classes/Watermark/PostType.php:175
+#, python-format
+msgid "%s watermark updated."
+msgid_plural "%s watermarks updated."
+msgstr[0] "Обновлено водяных знаков: %s."
+msgstr[1] "Обновлено водяных знаков: %s."
+msgstr[2] "Обновлено водяных знаков: %s."
+
+#: src/classes/Watermark/PostType.php:176
+msgid "1 watermarkt not updated, somebody is editing it."
+msgstr "Водяной знак не обновлён: его редактирует другой пользователь."
+
+#: src/classes/Watermark/PostType.php:178
+#, python-format
+msgid "%s watermark not updated, somebody is editing it."
+msgid_plural "%s watermarks not updated, somebody is editing them."
+msgstr[0] "Не обновлено водяных знаков: %s. Их редактирует другой пользователь."
+msgstr[1] "Не обновлено водяных знаков: %s. Их редактирует другой пользователь."
+msgstr[2] "Не обновлено водяных знаков: %s. Их редактирует другой пользователь."
+
+#: src/classes/Watermark/PostType.php:180
+#, python-format
+msgid "%s watermark permanently deleted."
+msgid_plural "%s watermarks permanently deleted."
+msgstr[0] "Безвозвратно удалено водяных знаков: %s."
+msgstr[1] "Безвозвратно удалено водяных знаков: %s."
+msgstr[2] "Безвозвратно удалено водяных знаков: %s."
+
+#: src/classes/Watermark/PostType.php:182
+#, python-format
+msgid "%s watermark moved to the Trash."
+msgid_plural "%s watermarks moved to the Trash."
+msgstr[0] "Перемещено в корзину водяных знаков: %s."
+msgstr[1] "Перемещено в корзину водяных знаков: %s."
+msgstr[2] "Перемещено в корзину водяных знаков: %s."
+
+#: src/classes/Watermark/PostType.php:184
+#, python-format
+msgid "%s watermark restored from the Trash."
+msgid_plural "%s watermarks restored from the Trash."
+msgstr[0] "Восстановлено из корзины водяных знаков: %s."
+msgstr[1] "Восстановлено из корзины водяных знаков: %s."
+msgstr[2] "Восстановлено из корзины водяных знаков: %s."
+
+#: src/classes/Placeholders/Resolver.php:69
+msgid "Placeholder must be an instance of abstract Placeholder class."
+msgstr "Плейсхолдер должен быть экземпляром абстрактного класса Placeholder."
+
+#: src/classes/Features/AttachmentOptOut.php:52
+msgid "Do not apply automatic watermarks to this image"
+msgstr "Не наносить автоматические водяные знаки на это изображение"
+
+#: src/classes/Features/AttachmentOptOut.php:56
+msgid "Automatic watermark"
+msgstr "Автоматический водяной знак"
+
+#: src/classes/Features/AttachmentOptOut.php:59
+msgid "This setting is also inherited by cropped or edited copies of this image."
+msgstr "Эта настройка также наследуется обрезанными и отредактированными копиями изображения."
+
+#: src/classes/Features/CacheBusting.php:47
+msgctxt "\"Cache busting\" setting description line 1"
+msgid "This feature will add version parameter to image file url. This will prevent browser from using cached image."
+msgstr "Эта функция добавляет параметр версии к URL изображения, чтобы браузер не использовал файл из кеша."
+
+#: src/classes/Features/CacheBusting.php:52
+msgctxt "\"Cache busting\" setting description line 2"
+msgid ""
+"Without this option turned on browser might display original image which was cached before instead of the watermarked"
+" one."
+msgstr ""
+"Если отключить эту настройку, браузер может показать закешированное исходное изображение вместо версии с водяным "
+"знаком."
+
+#: src/classes/Features/CacheBusting.php:57
+msgctxt "\"Cache busting\" setting description line 3"
+msgid "Turn this off only if it causes problems in your environment (e.g. images do not show at all)."
+msgstr "Отключайте эту настройку только в случае проблем в вашей среде (например, если изображения перестают отображаться)."
+
+#: src/classes/Features/CacheBusting.php:65
+msgid "Cache busting"
+msgstr "Обновление кеша изображений"
+
+#: src/classes/Features/SrcsetFilter.php:50
+msgid "Filter srcset"
+msgstr "Фильтрация srcset"
+
+#: src/classes/Features/SrcsetFilter.php:51
+msgctxt "Continuation of \"Filter srcset\" setting label."
+msgid "for watermarked images"
+msgstr "для изображений с водяными знаками"
+
+#: src/classes/Features/SrcsetFilter.php:55
+msgctxt "\"Filter srcset\" setting description line 1"
+msgid ""
+"Srcset attribute contains information about other image sizes and lets the browser decide which image to display "
+"based on the screen size."
+msgstr ""
+"Атрибут srcset содержит адреса изображений разных размеров и позволяет браузеру выбрать подходящий вариант в "
+"зависимости от размера экрана."
+
+#: src/classes/Features/SrcsetFilter.php:60
+msgctxt "\"Filter srcset\" setting description line 2"
+msgid "This is good in general but it might cause problems if some watermarks are applied only to certain image sizes."
+msgstr ""
+"Обычно это полезно, но может вызывать проблемы, если водяные знаки добавляются только к отдельным размерам "
+"изображений."
+
+#: src/classes/Features/SrcsetFilter.php:65
+msgctxt "\"Filter srcset\" setting description line 3"
+msgid "With this option enabled srcset attribute will only contain image sizes watermarked the same way."
+msgstr "При включённой настройке в srcset будут указаны только размеры изображений, обработанные одинаковым образом."
+
+#: src/classes/Core/Manager.php:67
+#, python-format
+msgid "Class \"%s\" does not exist."
+msgstr "Класс «%s» не существует."
+
+#: src/classes/Core/Manager.php:69
+msgid "Class \"%1$s\" must extend %2$s."
+msgstr "Класс «%1$s» должен наследоваться от «%2$s»."
+
+#: src/classes/Core/Manager.php:71
+msgid "Class \"%1$s\" must implement %2$s interface."
+msgstr "Класс «%1$s» должен реализовывать интерфейс «%2$s»."
+
+#: src/classes/Core/Manager.php:73
+#, python-format
+msgid "Object of type \"%s\" cannot be created."
+msgstr "Невозможно создать объект типа «%s»."
+
+#: src/classes/Core/Assets.php:144
+#, python-format
+msgid "You are about to permanently delete \"%s\". Are you sure?"
+msgstr "Вы собираетесь безвозвратно удалить «%s». Продолжить?"
+
+#: src/classes/Core/Assets.php:145
+msgid "There are no images eligible for watermarking."
+msgstr "Нет изображений, подходящих для нанесения водяного знака."
+
+#: src/classes/Core/Assets.php:146
+msgid "There are no backed up images."
+msgstr "Нет изображений с резервными копиями."
+
+#: src/classes/Core/Assets.php:148 src/classes/Core/Assets.php:188
+#, python-format
+msgid "Watermarked %s images"
+msgstr "Обработано изображений с водяным знаком: %s"
+
+#: src/classes/Core/Assets.php:150 src/classes/Core/Assets.php:190
+#, python-format
+msgid "Restored %s images"
+msgstr "Восстановлено изображений: %s"
+
+#: src/classes/Core/Assets.php:152 src/classes/Core/Assets.php:192
+#, python-format
+msgid "Successfully watermarked %s images."
+msgstr "Успешно обработано изображений с водяным знаком: %s."
+
+#: src/classes/Core/Assets.php:154 src/classes/Core/Assets.php:194
+#, python-format
+msgid "Successfully restored %s images."
+msgstr "Успешно восстановлено изображений: %s."
+
+#: src/classes/Core/Assets.php:156 src/classes/Core/Assets.php:196
+msgid "An error occured while processing %1$s: %2$s"
+msgstr "Ошибка при обработке %1$s: %2$s"
+
+#: src/classes/Core/Assets.php:175
+msgid "No items selected"
+msgstr "Элементы не выбраны"
+
+#: src/classes/Core/Assets.php:176
+msgid "Watermark Selected"
+msgstr "Нанести водяной знак на выбранные"
+
+#: src/classes/Core/Assets.php:179 src/classes/Core/Assets.php:251
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/classes/Core/Assets.php:180 src/views/dashboard/pages/tools.php:19
+msgid "Select Watermark"
+msgstr "Выберите водяной знак"
+
+#: src/classes/Core/Assets.php:182
+msgctxt "label for unsupported attachment type (other than image)"
+msgid "Not supported"
+msgstr "Не поддерживается"
+
+#: src/classes/Core/Assets.php:183
+msgctxt "label for image used as watermark"
+msgid "Used as watermark"
+msgstr "Используется как водяной знак"
+
+#: src/classes/Core/Assets.php:184
+msgctxt "label for attachments which has no backup to restore"
+msgid "No backup available"
+msgstr "Резервная копия отсутствует"
+
+#: src/classes/Core/Assets.php:185
+msgid "None from the selected items qualified for watermarking."
+msgstr "Среди выбранных элементов нет подходящих для нанесения водяного знака."
+
+#: src/classes/Core/Assets.php:186
+msgid "No backup available for any of selected items."
+msgstr "Для выбранных элементов нет резервных копий."
+
+#: src/classes/Core/Assets.php:249
+msgid "Yes"
+msgstr "Да"
+
+#: src/classes/Core/Assets.php:250
+msgid "OK"
+msgstr "OK"
+
+#: src/classes/Core/View.php:95
+#, python-format
+msgid "View name should be a string, %s given."
+msgstr "Имя представления должно быть строкой, получено: %s."
+
+#: src/classes/Core/View.php:95
+msgid "Invalid view name type"
+msgstr "Неверный тип имени представления"
+
+#: src/classes/Core/View.php:102
+#, python-format
+msgid "View file does not exist: %s"
+msgstr "Файл представления не существует: %s"
+
+#: src/classes/Core/View.php:102
+msgid "View not found"
+msgstr "Представление не найдено"
+
+#: src/classes/Core/Installer.php:369
+msgid "Image Watermark"
+msgstr "Графический водяной знак"
+
+#: src/classes/Core/Installer.php:420
+msgid "Text Watermark"
+msgstr "Текстовый водяной знак"
+
+#: src/classes/AttachmentProcessor/Manager.php:33
+msgid "GD"
+msgstr "GD"
+
+#: src/classes/AttachmentProcessor/Manager.php:42
+#, python-format
+msgid "Attachment processor class \"%s\" does not exist."
+msgstr "Класс обработчика вложений «%s» не существует."
+
+#: src/classes/AttachmentProcessor/Manager.php:44
+msgid "Attachment processor \"%1$s\" must extend %2$s."
+msgstr "Обработчик вложений «%1$s» должен наследоваться от «%2$s»."
+
+#: src/classes/AttachmentProcessor/Manager.php:46
+#, python-format
+msgid "Attachment processor of type \"%s\" cannot be created."
+msgstr "Невозможно создать обработчик вложений типа «%s»."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessor.php:73
+msgid "Params should be an array."
+msgstr "Параметры должны быть массивом."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessor.php:120
+msgid "Watermark should be an instance of Khilinski\\Watermark\\Watermark\\Watermark class."
+msgstr "Водяной знак должен быть экземпляром класса Khilinski\\Watermark\\Watermark\\Watermark."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:195
+msgid "Watermark should be instance of Khilinski Watermark."
+msgstr "Водяной знак должен быть экземпляром Khilinski Watermark."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:199
+msgid "Text preview can be only generated for text watermark."
+msgstr "Предварительный просмотр текста доступен только для текстового водяного знака."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:203
+msgid "Watermark text not specified."
+msgstr "Текст водяного знака не указан."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:210
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:514
+#, python-format
+msgid "Font \"%s\" could not be found. "
+msgstr "Не удалось найти шрифт «%s»."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:218
+msgid "Could not create output image."
+msgstr "Не удалось создать выходное изображение."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:383
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:507
+msgid "Could not create output image. Please check your server configuration."
+msgstr "Не удалось создать выходное изображение. Проверьте конфигурацию сервера."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:389
+msgid "Watermark image file does not exist."
+msgstr "Файл изображения водяного знака не существует."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:395
+msgid "Something went wrong while processing watermark image."
+msgstr "Произошла ошибка при обработке изображения водяного знака."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:434
+msgid "Could not create temporary image. Please check your server configuration."
+msgstr "Не удалось создать временное изображение. Проверьте конфигурацию сервера."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:492
+msgid "Something went wrong while applying watermark image."
+msgstr "Произошла ошибка при нанесении графического водяного знака."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:530
+msgid "Something went wrong while allocating text color."
+msgstr "Произошла ошибка при выделении цвета текста."
+
+#: src/classes/AttachmentProcessor/AttachmentProcessorGD.php:547
+msgid "Something went wrong while applying watermark text."
+msgstr "Произошла ошибка при нанесении текстового водяного знака."
+
+#: src/classes/Settings/Section.php:106
+#, python-format
+msgid "Settings must be an instance of Khilinski\\Watermark\\Settings\\Settings. %s given"
+msgstr "Параметр settings должен быть экземпляром Khilinski\\Watermark\\Settings\\Settings. Получен тип: %s."
+
+#: src/classes/Settings/Section.php:122
+#, python-format
+msgid "Field must be an instance of Khilinski\\Watermark\\Settings\\Field. %s given"
+msgstr "Поле должно быть экземпляром Khilinski\\Watermark\\Settings\\Field. Получен тип: %s."
+
+#: src/classes/Settings/Settings.php:59
+msgid "General"
+msgstr "Общие"
+
+#: src/classes/Settings/Settings.php:100
+msgid "Jpeg Quality"
+msgstr "Качество JPEG"
+
+#: src/classes/Settings/Settings.php:102
+msgid "Set jpeg quality from 0 (worst quality, smaller file) to 100 (best quality, biggest file). Set -1 for default quality."
+msgstr ""
+"Качество JPEG от 0 (минимальное качество и меньший размер файла) до 100 (максимальное качество и больший размер "
+"файла). Значение -1 использует качество по умолчанию."
+
+#: src/classes/Settings/Settings.php:110
+msgid "WebP Quality"
+msgstr "Качество WebP"
+
+#: src/classes/Settings/Settings.php:112
+msgid "WebP output quality from 0 (smallest file) to 100 (best quality)."
+msgstr "Качество выходного файла WebP от 0 (минимальный размер файла) до 100 (максимальное качество)."
+
+#: src/classes/Settings/Settings.php:120
+msgid "AVIF Quality"
+msgstr "Качество AVIF"
+
+#: src/classes/Settings/Settings.php:122
+msgid "AVIF output quality from 0 (smallest file) to 100 (best quality)."
+msgstr "Качество выходного файла AVIF от 0 (минимальный размер файла) до 100 (максимальное качество)."
+
+#: src/classes/Settings/Field.php:188 src/classes/Settings/Settings.php:154
+#, python-format
+msgid "Section must be an instance of Khilinski\\Watermark\\Settings\\Section. %s given"
+msgstr "Раздел должен быть экземпляром Khilinski\\Watermark\\Settings\\Section. Получен тип: %s."
+
+#: src/classes/Backup/LocalBackupper.php:59
+msgid "Could not copy attachment file to backup directory."
+msgstr "Не удалось скопировать файл вложения в каталог резервных копий."
+
+#: src/classes/Backup/LocalBackupper.php:82
+msgid "Could not restore attachment."
+msgstr "Не удалось восстановить вложение."
+
+#: src/classes/Backup/LocalBackupper.php:105
+msgid "Could not remove backup file."
+msgstr "Не удалось удалить файл резервной копии."
+
+#: src/classes/Backup/LocalBackupper.php:152
+msgid "Could not create backup directory."
+msgstr "Не удалось создать каталог резервных копий."
+
+#: src/classes/Backup/Manager.php:41
+msgid "Local Backup"
+msgstr "Локальная резервная копия"
+
+#: src/classes/Backup/Manager.php:50
+#, python-format
+msgid "Backupper class \"%s\" does not exist."
+msgstr "Класс обработчика резервных копий «%s» не существует."
+
+#: src/classes/Backup/Manager.php:52
+msgid "Backupper \"%1$s\" must implement %2$s interface."
+msgstr "Обработчик резервных копий «%1$s» должен реализовывать интерфейс «%2$s»."
+
+#: src/classes/Backup/Manager.php:54
+#, python-format
+msgid "Backupper of type \"%s\" cannot be created."
+msgstr "Невозможно создать обработчик резервных копий типа «%s»."
+
+#: src/classes/Backup/Manager.php:69
+msgid "Backup"
+msgstr "Резервное копирование"
+
+#: src/classes/Backup/Manager.php:83
+msgid "Enable backup"
+msgstr "Включить резервное копирование"
+
+#: src/classes/Backup/Manager.php:100
+msgid "Backupper"
+msgstr "Обработчик резервных копий"
+
+#: src/classes/Placeholders/Attachment/AttachmentUploadDate.php:25
+msgid "Attachment upload date"
+msgstr "Дата загрузки изображения"
+
+#: src/classes/Placeholders/Attachment/AttachmentMimeType.php:25
+msgid "Attachment MIME type"
+msgstr "MIME-тип вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentID.php:25
+msgid "Attachment ID"
+msgstr "ID вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentPage.php:25
+msgid "Attachment page URL"
+msgstr "URL страницы вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentPage.php:26
+msgid "http://example.com/forest-landscape"
+msgstr "http://example.com/forest-landscape"
+
+#: src/classes/Placeholders/Attachment/AttachmentSize.php:25
+msgid "Attachment size"
+msgstr "Размер вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentSize.php:26
+msgid "2 MB"
+msgstr "2 МБ"
+
+#: src/classes/Placeholders/Attachment/AttachmentDirectUrl.php:25
+msgid "Attachment direct URL"
+msgstr "Прямая ссылка на файл вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentDirectUrl.php:26
+msgid "http://example.com/wp-content/uploads/2018/02/forest-landscape.jpg"
+msgstr "http://example.com/wp-content/uploads/2018/02/forest-landscape.jpg"
+
+#: src/classes/Placeholders/Attachment/AttachmentTitle.php:25
+msgid "Attachment title"
+msgstr "Название вложения"
+
+#: src/classes/Placeholders/Attachment/AttachmentTitle.php:26
+msgid "Forest landscape"
+msgstr "Лесной пейзаж"
+
+#: src/classes/Placeholders/Attachment/AttachmentWidth.php:25
+msgid "Attachment width"
+msgstr "Ширина изображения"
+
+#: src/classes/Placeholders/Attachment/AttachmentHeight.php:25
+msgid "Attachment height"
+msgstr "Высота изображения"
+
+#: src/classes/Placeholders/Author/AuthorDisplayName.php:25
+msgid "Author display name"
+msgstr "Отображаемое имя автора"
+
+#: src/classes/Placeholders/Author/AuthorDisplayName.php:26 src/classes/Placeholders/User/UserDisplayName.php:26
+msgid "John - fast finegrs - Doe"
+msgstr "John - fast finegrs - Doe"
+
+#: src/classes/Placeholders/Author/AuthorUrl.php:25
+msgid "Author website URL"
+msgstr "Сайт автора"
+
+#: src/classes/Placeholders/Author/AuthorUrl.php:26 src/classes/Placeholders/User/UserUrl.php:26
+msgid "johndoe.com"
+msgstr "johndoe.com"
+
+#: src/classes/Placeholders/Author/AuthorLogin.php:25
+msgid "Author login"
+msgstr "Имя пользователя автора"
+
+#: src/classes/Placeholders/Author/AuthorLogin.php:26 src/classes/Placeholders/User/UserLogin.php:26
+msgid "johndoe"
+msgstr "johndoe"
+
+#: src/classes/Placeholders/Author/AuthorEmail.php:25
+msgid "Author email"
+msgstr "Электронная почта автора"
+
+#: src/classes/Placeholders/Author/AuthorEmail.php:26 src/classes/Placeholders/User/UserEmail.php:26
+msgid "john.doe@example.com"
+msgstr "john.doe@example.com"
+
+#: src/classes/Placeholders/Author/AuthorNicename.php:25
+msgid "Author nicename"
+msgstr "Ник автора"
+
+#: src/classes/Placeholders/Author/AuthorNicename.php:26 src/classes/Placeholders/User/UserNicename.php:26
+msgid "Johhnie"
+msgstr "Johhnie"
+
+#: src/classes/Placeholders/Author/AuthorRole.php:25
+msgid "Author role"
+msgstr "Роль автора"
+
+#: src/classes/Placeholders/Author/AuthorRole.php:26 src/classes/Placeholders/User/UserRole.php:26
+msgid "Subscriber"
+msgstr "Подписчик"
+
+#: src/classes/Placeholders/Author/AuthorLastName.php:25
+msgid "Author last name"
+msgstr "Фамилия автора"
+
+#: src/classes/Placeholders/Author/AuthorLastName.php:26 src/classes/Placeholders/User/UserLastName.php:26
+msgid "Doe"
+msgstr "Doe"
+
+#: src/classes/Placeholders/Author/AuthorID.php:25
+msgid "Author ID"
+msgstr "ID автора"
+
+#: src/classes/Placeholders/Author/AuthorFirstName.php:25
+msgid "Author first name"
+msgstr "Имя автора"
+
+#: src/classes/Placeholders/Author/AuthorFirstName.php:26 src/classes/Placeholders/User/UserFirstName.php:26
+msgid "John"
+msgstr "John"
+
+#: src/classes/Placeholders/DateTime/Date.php:25
+msgid "Current date"
+msgstr "Текущая дата"
+
+#: src/classes/Placeholders/DateTime/Time.php:25
+msgid "Current time"
+msgstr "Текущее время"
+
+#: src/classes/Placeholders/Blog/BlogUrl.php:25
+msgid "Blog URL"
+msgstr "URL сайта"
+
+#: src/classes/Placeholders/Blog/BlogUrl.php:26
+msgid "http://example.com"
+msgstr "http://example.com"
+
+#: src/classes/Placeholders/Blog/AdminEmail.php:25
+msgid "Admin email"
+msgstr "Электронная почта администратора"
+
+#: src/classes/Placeholders/Blog/AdminEmail.php:26
+msgid "admin@example.com"
+msgstr "admin@example.com"
+
+#: src/classes/Placeholders/Blog/BlogName.php:25
+msgid "Blog name"
+msgstr "Название сайта"
+
+#: src/classes/Placeholders/Blog/BlogName.php:26
+msgid "John Doe's Blog"
+msgstr "Блог John Doe"
+
+#: src/classes/Placeholders/User/UserNicename.php:25
+msgid "User nicename"
+msgstr "Ник пользователя"
+
+#: src/classes/Placeholders/User/UserUrl.php:25
+msgid "User website URL"
+msgstr "Сайт пользователя"
+
+#: src/classes/Placeholders/User/UserFirstName.php:25
+msgid "User first name"
+msgstr "Имя пользователя"
+
+#: src/classes/Placeholders/User/UserRole.php:25
+msgid "User role"
+msgstr "Роль пользователя"
+
+#: src/classes/Placeholders/User/UserDisplayName.php:25
+msgid "User display name"
+msgstr "Отображаемое имя пользователя"
+
+#: src/classes/Placeholders/User/UserID.php:25
+msgid "User ID"
+msgstr "ID пользователя"
+
+#: src/classes/Placeholders/User/UserLogin.php:25
+msgid "User login"
+msgstr "Логин пользователя"
+
+#: src/classes/Placeholders/User/UserEmail.php:25
+msgid "User email"
+msgstr "Электронная почта пользователя"
+
+#: src/classes/Placeholders/User/UserLastName.php:25
+msgid "User last name"
+msgstr "Фамилия пользователя"
+
+#: src/classes/Metaboxes/Watermark/Placeholders.php:32
+msgid "Placeholders"
+msgstr "Переменные (плейсхолдеры)"
+
+#: src/classes/Metaboxes/Watermark/Scaling.php:24
+msgid "Scaling"
+msgstr "Масштабирование"
+
+#: src/classes/Metaboxes/Watermark/ApplyingRules.php:28
+msgid "Applying Rules"
+msgstr "Правила применения"
+
+#: src/classes/Metaboxes/Watermark/Preview.php:38
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: src/classes/Metaboxes/Watermark/Preview.php:65
+msgid "Select preview image"
+msgstr "Выбрать изображение для предпросмотра"
+
+#: src/classes/Metaboxes/Watermark/Preview.php:66
+msgid "Change preview image"
+msgstr "Изменить изображение предпросмотра"
+
+#: src/classes/Metaboxes/Watermark/Preview.php:97
+msgid "No attachment id."
+msgstr "Не указан ID вложения."
+
+#: src/classes/Metaboxes/Watermark/Preview.php:103
+msgid "No watermark id."
+msgstr "Не указан ID водяного знака."
+
+#: src/classes/Metaboxes/Watermark/Preview.php:119
+msgid "Saving preview image failed."
+msgstr "Не удалось сохранить изображение предпросмотра."
+
+#: src/classes/Metaboxes/Watermark/Alignment.php:24 src/views/edit-screen/metaboxes/watermark/alignment.php:13
+msgid "Alignment"
+msgstr "Выравнивание"
+
+#: src/classes/Metaboxes/Watermark/Submitdiv.php:24 src/views/edit-screen/metaboxes/watermark/submitdiv.php:23
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/classes/Metaboxes/Watermark/TextOptions.php:27
+msgid "Text Options"
+msgstr "Настройки текста"
+
+#: src/views/notices/untrash-error.php:10
+msgid "You can only have 2 active watermarks. Please delete some other watermark to restore this one."
+msgstr "Можно использовать не более двух активных водяных знаков. Удалите другой водяной знак, чтобы восстановить этот."
+
+#: src/views/notices/auto-watermark-warning.php:14
+msgid "All images uploaded on this page will be watermarked by Auto Watermark feature."
+msgstr "Ко всем изображениям, загружаемым на этой странице, будет применён автоматический водяной знак."
+
+#: src/views/notices/auto-watermark-warning.php:16
+msgctxt "link text for media library in grid mode"
+msgid "Grid Mode"
+msgstr "Режим сетки"
+
+#: src/views/notices/auto-watermark-warning.php:20
+#, python-format
+msgid "Use %s instead, so you can enable/disable Auto Watermark feature."
+msgstr "Используйте %s, чтобы управлять включением и отключением автоматического водяного знака."
+
+#: src/views/notices/watermarks-number-exceeded-error.php:10
+msgid "You can only configure 2 watermarks. Please edit already existing ones."
+msgstr "Можно настроить не более двух водяных знаков. Отредактируйте уже существующие."
+
+#: src/views/edit-screen/watermark-type-selector.php:11
+msgid "Watermark Type"
+msgstr "Тип водяного знака"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:29
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:34 src/views/upload/switch.php:13
+msgid "Auto Watermark"
+msgstr "Автоматический водяной знак"
+
+#: src/views/dashboard/pages/permissions.php:50 src/views/dashboard/pages/settings.php:19
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+#: src/views/dashboard/pages/tools.php:12
+msgid "Bulk Watermark"
+msgstr "Массовое нанесение водяных знаков"
+
+#: src/views/dashboard/pages/tools.php:14
+msgid "Using this tool you can quickly apply watermark to all images in the Media Library."
+msgstr "Этот инструмент позволяет быстро добавить водяной знак ко всем изображениям в медиатеке."
+
+#: src/views/dashboard/pages/tools.php:28
+msgid "Start"
+msgstr "Начать"
+
+#: src/views/dashboard/pages/tools.php:29
+msgid ""
+"Note: The same watermark will never get applied twice to the same image. This tool is safe to use even if some of the"
+" images are already watermarked."
+msgstr ""
+"Один и тот же водяной знак не будет применён к одному изображению повторно. Инструмент безопасно использовать, даже "
+"если некоторые изображения уже обработаны."
+
+#: src/views/dashboard/pages/tools.php:31
+msgid "There are no image attachments in your Media Library available for watermarking."
+msgstr "В медиатеке нет изображений, доступных для нанесения водяного знака."
+
+#: src/views/dashboard/pages/tools.php:34
+msgctxt "link text for new watermark page"
+msgid "create watermark"
+msgstr "создать водяной знак"
+
+#: src/views/dashboard/pages/tools.php:36
+#, python-format
+msgid "There are no watermarks configured. Please %s first."
+msgstr "Водяные знаки ещё не настроены. Сначала %s."
+
+#: src/views/dashboard/pages/tools.php:44
+msgid "Restore Backup"
+msgstr "Восстановление резервных копий"
+
+#: src/views/dashboard/pages/tools.php:46
+msgid "Here you can quickly restore backup for all images in Media Library."
+msgstr "Здесь можно быстро восстановить резервные копии всех изображений в медиатеке."
+
+#: src/views/dashboard/pages/tools.php:51
+#, python-format
+msgid "There is %s backed up image in your Media Library."
+msgid_plural "There are %s backed up images in your Media Library."
+msgstr[0] "В медиатеке есть резервные копии изображений: %s."
+msgstr[1] "В медиатеке есть резервные копии изображений: %s."
+msgstr[2] "В медиатеке есть резервные копии изображений: %s."
+
+#: src/views/dashboard/pages/tools.php:61
+msgid "Restore"
+msgstr "Восстановить"
+
+#: src/views/dashboard/pages/tools.php:62
+msgid "There are no backed up images in your Media Library."
+msgstr "В медиатеке нет изображений с резервными копиями."
+
+#: src/views/dashboard/pages/permissions.php:11
+msgid ""
+"Select, which user roles can have a permission to apply watermarks (only roles with permission to upload files are "
+"listed here)"
+msgstr ""
+"Выберите роли пользователей, которым разрешено наносить водяные знаки. Здесь отображаются только роли с правом "
+"загрузки файлов."
+
+#: src/views/dashboard/pages/permissions.php:27
+msgid "Allow to create watermarks"
+msgstr "Разрешить создание водяных знаков"
+
+#: src/views/dashboard/pages/permissions.php:33
+msgid "Allow to edit others watermarks"
+msgstr "Разрешить редактирование чужих водяных знаков"
+
+#: src/views/dashboard/pages/permissions.php:39
+msgid "Allow to apply watermarks"
+msgstr "Разрешить нанесение водяных знаков"
+
+#: src/views/dashboard/pages/watermarks.php:19 src/views/dashboard/pages/watermarks.php:37
+#, python-format
+msgid "Edit “%s”"
+msgstr "Изменить «%s»"
+
+#: src/views/dashboard/pages/watermarks.php:37
+msgid "Edit"
+msgstr "Изменить"
+
+#: src/views/dashboard/pages/watermarks.php:41
+#, python-format
+msgid "Permanently Delete “%s”"
+msgstr "Безвозвратно удалить «%s»"
+
+#: src/views/dashboard/pages/watermarks.php:41 src/views/edit-screen/metaboxes/watermark/submitdiv.php:18
+msgid "Delete Permanently"
+msgstr "Удалить безвозвратно"
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:14
+msgid "Choose preview image"
+msgstr "Выбрать изображение для предпросмотра"
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:14
+msgid "Set as preview image"
+msgstr "Установить как изображение предпросмотра"
+
+#: src/views/edit-screen/metaboxes/watermark/preview.php:18
+msgid "Click on image to show fullsize preview."
+msgstr "Нажмите на изображение, чтобы посмотреть его в полном размере."
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:46
+msgid "Offset"
+msgstr "Смещение"
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:50
+msgid "x"
+msgstr "x"
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:57 src/views/edit-screen/metaboxes/watermark/alignment.php:71
+msgid "px"
+msgstr "px"
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:58 src/views/edit-screen/metaboxes/watermark/alignment.php:72
+msgid "%"
+msgstr "%"
+
+#: src/views/edit-screen/metaboxes/watermark/alignment.php:64
+msgid "y"
+msgstr "y"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Choose Watermark Image"
+msgstr "Выбрать изображение водяного знака"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Set as Watermark Image"
+msgstr "Установить как изображение водяного знака"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:21
+msgid "Select/Upload Image"
+msgstr "Выбрать / загрузить изображение"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:22
+msgid "Note: Opacity can be applied to gif and jpg images only."
+msgstr "Примечание: прозрачность можно настроить только для GIF и JPG."
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:26
+msgid "Click on image to change it."
+msgstr "Нажмите на изображение, чтобы заменить его."
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:50
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:31
+msgid "Opacity"
+msgstr "Непрозрачность"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:39
+msgid "Opacity does not apply to png images."
+msgstr "Непрозрачность не применяется к PNG."
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:48
+msgid "Watermark text"
+msgstr "Текст водяного знака"
+
+#: src/views/edit-screen/metaboxes/watermark/watermark-content.php:49
+msgid "You can use placeholders listed in \"Placeholders\" metabox."
+msgstr "Можно использовать переменные, перечисленные в блоке «Переменные»."
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:13
+msgid "Font"
+msgstr "Шрифт"
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:23
+msgid "Text color"
+msgstr "Цвет текста"
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:28
+msgid "Text size"
+msgstr "Размер текста"
+
+#: src/views/edit-screen/metaboxes/watermark/text-options.php:39
+msgid "Text angle"
+msgstr "Угол наклона текста"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:13
+msgid "Scaling mode"
+msgstr "Режим масштабирования"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:16
+msgid "None"
+msgstr "Нет"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:17
+msgid "Cover"
+msgstr "Заполнить"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:18
+msgid "Contain"
+msgstr "Вписать"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:19
+msgid "Fit to width"
+msgstr "По ширине"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:20
+msgid "Fit to height"
+msgstr "По высоте"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:25
+msgid "Scale down only"
+msgstr "Только уменьшать"
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:28
+msgid "Check this option to scale watermark only if watermark image is larger than the image being watermarked."
+msgstr ""
+"Включите эту опцию, чтобы уменьшать водяной знак только в том случае, если он больше изображения, на которое "
+"наносится."
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:30
+msgid ""
+"Note: if this option is not checked watermark image will also get scaled up on bigger images which might result in "
+"loss of quality/redability."
+msgstr ""
+"Если опция отключена, водяной знак также будет увеличиваться на крупных изображениях, что может ухудшить качество и "
+"читаемость."
+
+#: src/views/edit-screen/metaboxes/watermark/scaling.php:34
+msgid "Scale"
+msgstr "Масштаб"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:13
+msgid "Image sizes"
+msgstr "Размеры изображений"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:24
+msgid "Select which image sizes should be watermarked"
+msgstr "Выберите размеры изображений, на которые нужно наносить водяной знак."
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:30
+msgid ""
+"Auto Watermark option allows to apply watermark automatically during image upload. Below you can configure this "
+"behavior."
+msgstr ""
+"Опция «Автоматический водяной знак» позволяет автоматически наносить водяной знак при загрузке изображения. Ниже "
+"можно настроить это поведение."
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:37
+msgid "Automatically apply this watermark during image upload"
+msgstr "Автоматически наносить этот водяной знак при загрузке изображения"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:42
+msgid "Image types"
+msgstr "Типы изображений"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:53
+msgid "Select which image types should be automatically watermarked"
+msgstr "Выберите типы изображений, для которых нужно автоматически наносить водяной знак."
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:57
+msgid "Post types"
+msgstr "Типы записей"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:62
+msgid "Unattached Images"
+msgstr "Не прикреплённые изображения"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:63
+msgid "uploaded through the media library page"
+msgstr "загруженные через страницу медиатеки"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:76
+msgid "Select what post type attachments should be automatically watermarked"
+msgstr "Выберите типы записей, к которым должны относиться вложения для автоматического нанесения водяного знака."
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:80
+msgid "Allow for all users"
+msgstr "Разрешить всем пользователям"
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:83
+msgid "Check this to enable Auto Watermark for all users"
+msgstr "Включите эту опцию, чтобы активировать автоматическое нанесение водяных знаков для всех пользователей."
+
+#: src/views/edit-screen/metaboxes/watermark/applying-rules.php:85
+msgid "If unchecked, Auto Watermark function will depend on the role settings."
+msgstr "Если опция отключена, автоматическое нанесение водяных знаков будет зависеть от настроек ролей пользователей."
+
+#: src/views/edit-screen/metaboxes/watermark/preview-popup.php:11
+msgid "Close media panel"
+msgstr "Закрыть панель медиафайлов"
+
+#: src/views/edit-screen/metaboxes/watermark/preview-popup.php:14
+msgid "Watermark preview"
+msgstr "Предпросмотр водяного знака"
+
+#: src/views/edit-screen/metaboxes/watermark/placeholders.php:10
+msgid "Search placeholders"
+msgstr "Поиск переменных"
+
+#: src/views/edit-screen/metaboxes/watermark/placeholders.php:18
+msgid "Example:"
+msgstr "Пример:"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:18
+msgid "Applied"
+msgstr "Применён"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:20
+msgid "Apply"
+msgstr "Применить"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:32
+msgid "Apply all watermarks"
+msgstr "Применить все водяные знаки"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:34
+msgid "Apply remaining watermarks"
+msgstr "Применить оставшиеся водяные знаки"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:42
+msgid "Restore original image"
+msgstr "Восстановить исходное изображение"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:47
+msgid "There are no watermarks configured."
+msgstr "Водяные знаки не настроены."
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:48
+msgid "Create watermark"
+msgstr "Создать водяной знак"
+
+#: src/views/edit-screen/metaboxes/attachment/watermarks.php:52
+msgid "This image contains watermarks which has been removed:"
+msgstr "На этом изображении были удалены следующие водяные знаки:"
+
+#: src/views/edit-screen/metaboxes/attachment/used-as-watermark.php:10
+msgid "This image is used as watermark image in the following watermarks:"
+msgstr "Это изображение используется в качестве водяного знака в следующих настройках:"
+
